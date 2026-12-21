@@ -36,6 +36,13 @@ df.loc[len(df.index)] = new_row_loc111
 new_row_loc11111 = {"Name": "GF111", "Age": 111, "City": "City111", "City21": "City111"}
 df.loc[len(df.index)] = new_row_loc11111
 
+new_row_loc111112 = {
+    "Name": "GF1112",
+    "Age": 2111,
+    "City2": "City1112",
+    "City221": "City111",
+}
+df.loc[len(df.index)] = new_row_loc111112
 # Ensure the "data" directory exists at the root level
 data_dir = "data"
 os.makedirs(data_dir, exist_ok=True)
