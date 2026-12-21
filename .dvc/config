@@ -1,0 +1,4 @@
+[core]
+    remote = paresh
+['remote "paresh"']
+    url = ../s3
